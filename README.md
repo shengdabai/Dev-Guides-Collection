@@ -1,79 +1,25 @@
-# dev-guides-collection
+# AI 开发与学习指南 · Dev Guides Collection
 
-Practical, copy-paste-ready bilingual (中文/EN) guides for Cursor, Claude Code, Antigravity & AI-assisted Gaokao prep.
+这是一组可直接阅读的中文指南。内容涵盖 Cursor、Antigravity、Claude Code 辅助开发和 AI 辅助复习。仓库没有应用运行入口，也不需要安装 npm 依赖。
 
-## Business Context
+## 从哪一篇开始
 
-- **Category:** AI workflow infrastructure
-- **Audience:** AI builders, creators, independent developers, and small teams that want repeatable local AI workflows.
-- **Repository status:** Public repository. Keep examples, docs, and issues free of credentials, private data, and machine-specific paths.
-- **Topics:** ai-assistant, ai-coding, antigravity, claude-code, cursor, dev-guides, developer-tools, gaokao, prompt-engineering, vibe-coding
+| 你想做什么 | 阅读入口 | 使用边界 |
+| --- | --- | --- |
+| 了解 Cursor 的常用操作、快捷键和工作流 | [Cursor 使用指南](Cursor使用指南.md) | 菜单、订阅和用量以你实际使用的版本为准。 |
+| 调整 Antigravity 的工作模式和项目规则 | [Antigravity 优化设置指南](Antigravity优化设置指南.md) | 先在测试项目验证设置，避免把示例直接覆盖到日常项目。 |
+| 用 Claude Code 辅助需求拆解、实现和交接 | [编程指南 CC](编程指南CC.md) | 提示词是示例，不是项目实测或发布门禁。 |
+| 设计 AI 辅助复习和学习追踪 | [青海高考复习指南 CC](高考复习指南CC.md) | 省情章节讨论的是 2025 年，报考政策以当年考试院公告为准。 |
+| 查阅 n8n 工作流数据附表 | [工作流数据集（XLSX）](n8n_workflows_数据集.xlsx) | 这是表格，不是可直接导入或执行的 n8n 工作流。 |
 
-## What This Project Is For
+在 GitHub 打开任一指南即可。需要离线查阅时，可下载仓库并用 Markdown 编辑器打开对应文件。不需要登录工具账号来阅读，也不要把密钥、个人材料或内部路径填进公开示例。
 
-- Practical, copy-paste-ready bilingual (中文/EN) guides for Cursor, Claude Code, Antigravity & AI-assisted Gaokao prep.
-- Package repeatable AI workflows into reusable local assets.
-- Reduce one-off prompt work with versioned skills, guardrails, and handoff files.
+## Start here
 
-## Where It Fits
+This is a documentation collection, not a Node.js app. Open the Chinese-language [Cursor guide](Cursor使用指南.md), [Antigravity guide](Antigravity优化设置指南.md), [Claude Code workflow guide](编程指南CC.md), or [Qinghai AI study guide](高考复习指南CC.md). The study guide includes a historical 2025 policy section. Check the current exam authority notices and your actual software version before acting on time-sensitive examples. The [XLSX dataset](n8n_workflows_数据集.xlsx) is a reference table, not an executable workflow.
 
-This repository is part of a broader AI local-workbench operating model: reusable skills, local automation, auditable configuration, and repeatable delivery workflows.
+## 维护与许可
 
-## Technical Overview
+文档修改前检查相对链接。涉及菜单、模型、价格或报考政策时，在对应版本或官方公告复核。仓库的 Repository Hygiene 工作流不验证这些外部事实。
 
-- **Primary language:** Not classified by GitHub
-- **Detected stack:** Node.js
-- **Default branch:** `main`
-- **Visibility:** `PUBLIC`
-- **License:** MIT License
-
-## Repository Map
-
-- `Antigravity优化设置指南.md`
-- `Cursor使用指南.md`
-- `LICENSE`
-- `README.md`
-- `SECURITY.md`
-- `n8n_workflows_数据集.xlsx`
-- `package-lock.json`
-- `package.json`
-- `编程指南CC.md`
-- `高考复习指南CC.md`
-
-## Quick Start
-
-Use the commands that match the current project state:
-
-```bash
-npm install
-```
-
-| Command | Purpose |
-|---|---|
-| `npm install` | Install project dependencies. |
-
-## Operating Notes
-
-- Keep real credentials out of the repository. Use local environment files, GitHub repository secrets, or the deployment platform secret manager.
-- If a `.env.example` file exists, treat it as documentation only; never commit filled-in `.env` files.
-- Before publishing screenshots, demos, or client examples, remove private names, internal paths, account IDs, and API endpoints.
-- The `Repository Hygiene` workflow is a lightweight guardrail, not a replacement for product-specific tests.
-
-## Delivery Checklist
-
-- [ ] README describes the user, business outcome, and operating boundary.
-- [ ] Setup or preview commands are current and do not rely on private machine state.
-- [ ] No real secrets, private user data, or machine-local state are tracked.
-- [ ] Screenshots, demos, or sample outputs are safe to share publicly when the repository is public.
-- [ ] Product-specific tests or smoke checks are documented before production use.
-
-## Roadmap
-
-- Tighten the fastest path from clone to useful demo.
-- Add project-specific screenshots, sample outputs, or a short walkthrough where useful.
-- Promote repeated manual steps into scripts, tests, or documented workflows.
-- Keep security, privacy, and licensing boundaries explicit as the project evolves.
-
-## Maintainer Notes
-
-Maintained by [Tony Sheng](https://github.com/shengdabai). This README is written as a business-facing handoff: it should help a future collaborator, client, or reviewer understand why the repository exists, how to inspect it, and what must be true before it is reused or shipped.
+由 [Tony Sheng](https://github.com/shengdabai) 维护。安全问题按 [SECURITY.md](SECURITY.md) 报告。许可见 [MIT LICENSE](LICENSE)。
