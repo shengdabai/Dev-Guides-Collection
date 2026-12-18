@@ -14,12 +14,41 @@
 
 在 GitHub 打开任一指南即可。需要离线查阅时，可下载仓库并用 Markdown 编辑器打开对应文件。不需要登录工具账号来阅读，也不要把密钥、个人材料或内部路径填进公开示例。
 
+## 目录结构与主题索引 / Directory Structure & Topic Index
+
+| 文件 | 类型 | 主题范围 | 适用对象 |
+| --- | --- | --- | --- |
+| [`Cursor使用指南.md`](Cursor使用指南.md) | Markdown | Cursor 安装、常用操作、快捷键与 AI 编程工作流 | 使用 Cursor 的开发者 |
+| [`Antigravity优化设置指南.md`](Antigravity优化设置指南.md) | Markdown | Antigravity 工作模式、规则配置与项目级调优建议 | 使用 Antigravity 的开发者 |
+| [`编程指南CC.md`](编程指南CC.md) | Markdown | Claude Code 需求拆解、实现节奏与任务交接实践 | 使用 Claude Code 的开发者 |
+| [`高考复习指南CC.md`](高考复习指南CC.md) | Markdown | AI 辅助复习策略、学习追踪与青海 2025 省情参考 | 备考学生与家长 |
+| [`n8n_workflows_数据集.xlsx`](n8n_workflows_数据集.xlsx) | Excel 表格 | n8n 工作流参考数据附表（不可直接导入执行） | 自动化工作流调研者 |
+| [`SECURITY.md`](SECURITY.md) | Markdown | 安全问题报告渠道与处理说明 | 协作者与安全研究者 |
+| [`.github/workflows/repository-hygiene.yml`](.github/workflows/repository-hygiene.yml) | GitHub Actions | 仓库卫生检查（README、SECURITY、敏感文件拦截与许可检查） | 维护者与贡献者 |
+| [`LICENSE`](LICENSE) | Text | MIT 开源许可证全文 | 所有使用者 |
+
+## 使用与导航指南 / Usage & Navigation
+
+本仓库是纯文档与参考数据集，无构建或运行命令。在线可直接点击上表阅读；本地检索和离线查阅可运行：
+
+```bash
+git clone https://github.com/shengdabai/Dev-Guides-Collection.git
+cd Dev-Guides-Collection
+
+# 按关键词在全部中文指南中检索（任选其一）
+grep -rn "关键词" *.md
+```
+
 ## Start here
 
 This is a documentation collection, not a Node.js app. Open the Chinese-language [Cursor guide](Cursor使用指南.md), [Antigravity guide](Antigravity优化设置指南.md), [Claude Code workflow guide](编程指南CC.md), or [Qinghai AI study guide](高考复习指南CC.md). The study guide includes a historical 2025 policy section. Check the current exam authority notices and your actual software version before acting on time-sensitive examples. The [XLSX dataset](n8n_workflows_数据集.xlsx) is a reference table, not an executable workflow.
 
-## 维护与许可
+## 维护与安全
 
-文档修改前检查相对链接。涉及菜单、模型、价格或报考政策时，在对应版本或官方公告复核。仓库的 Repository Hygiene 工作流不验证这些外部事实。
+文档修改前检查相对链接。涉及菜单、模型、价格或报考政策时，在对应版本或官方公告复核。仓库的 Repository Hygiene 工作流（[`.github/workflows/repository-hygiene.yml`](.github/workflows/repository-hygiene.yml)）只检查仓库结构与敏感文件，不验证这些外部事实。
 
-由 [Tony Sheng](https://github.com/shengdabai) 维护。安全问题按 [SECURITY.md](SECURITY.md) 报告。许可见 [MIT LICENSE](LICENSE)。
+由 [Tony Sheng](https://github.com/shengdabai) 维护。安全问题按 [SECURITY.md](SECURITY.md) 报告。
+
+## 许可 / License
+
+本项目采用 [MIT License](LICENSE) 开源许可。
